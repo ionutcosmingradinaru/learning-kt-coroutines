@@ -1,0 +1,12 @@
+{
+  "data": {
+    "id": "036feed0-da8a-42c9-ab9a-57449b530b13",
+    "type": "breed",
+    "attributes": {
+      "name": "Affenpinscher",
+      "description": "Small playful companion dog from Germany.",
+      "hypoallergenic": true,
+      "male_weight": { "max": 5, "min": 3 }
+    }
+  }
+}

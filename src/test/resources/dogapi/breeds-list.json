@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "id": "036feed0-da8a-42c9-ab9a-57449b530b13",
+      "type": "breed",
+      "attributes": {
+        "name": "Affenpinscher",
+        "description": "Small playful companion dog from Germany.",
+        "hypoallergenic": true,
+        "male_weight": { "max": 5, "min": 3 }
+      }
+    },
+    {
+      "id": "dd9362cc-52e0-462d-b856-fccdcf24b140",
+      "type": "breed",
+      "attributes": {
+        "name": "Afghan Hound",
+        "description": "Large elegant sighthound from Afghanistan.",
+        "hypoallergenic": false,
+        "male_weight": { "max": 27, "min": 23 }
+      }
+    },
+    {
+      "id": "1460844f-841c-4de8-b788-271aa4d63224",
+      "type": "breed",
+      "attributes": {
+        "name": "Airedale Terrier",
+        "description": "Large powerful terrier from England.",
+        "hypoallergenic": false,
+        "male_weight": { "max": 23, "min": 20 }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "data": {
+    "id": "dd9362cc-52e0-462d-b856-fccdcf24b140",
+    "type": "breed",
+    "attributes": {
+      "name": "Afghan Hound",
+      "description": "Large elegant sighthound from Afghanistan.",
+      "hypoallergenic": false,
+      "male_weight": { "max": 27, "min": 23 }
+    }
+  }
+}

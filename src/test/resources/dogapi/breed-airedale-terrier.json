@@ -1,0 +1,12 @@
+{
+  "data": {
+    "id": "1460844f-841c-4de8-b788-271aa4d63224",
+    "type": "breed",
+    "attributes": {
+      "name": "Airedale Terrier",
+      "description": "Large powerful terrier from England.",
+      "hypoallergenic": false,
+      "male_weight": { "max": 23, "min": 20 }
+    }
+  }
+}
